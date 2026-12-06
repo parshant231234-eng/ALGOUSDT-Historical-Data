@@ -8,9 +8,9 @@ An institutional-grade, open-source archive of cleaned, standardized, and valida
 - **Symbol:** `ALGOUSDT`
 - **Market:** Binance Spot
 - **Timeframe:** 1 Minute (`1m`)
-- **Total Months:** `90` months
-- **Total Candles:** `3,909,411` 1-minute candles
-- **Historical Range:** `2019-06-22 00:00:00` to `2026-11-28 23:59:00` (UTC)
+- **Total Months:** `91` months
+- **Total Candles:** `3,916,611` 1-minute candles
+- **Historical Range:** `2019-06-22 00:00:00` to `2026-12-05 23:59:00` (UTC)
 - **Schema:** `timestamp, datetime_utc, open, high, low, close, volume, quote_volume, trade_count, taker_buy_volume, taker_buy_quote_volume`
 
 ---
@@ -33,7 +33,7 @@ Load any month directly from GitHub's raw CDN without cloning the repository:
 ```python
 import pandas as pd
 
-url = "https://raw.githubusercontent.com/parshant231234-eng/ALGOUSDT-Historical-Data/main/1m/2026/11/ALGOUSDT_1m_2026-11.csv"
+url = "https://raw.githubusercontent.com/parshant231234-eng/ALGOUSDT-Historical-Data/main/1m/2026/12/ALGOUSDT_1m_2026-12.csv"
 df = pd.read_csv(url)
 print(df.head())
 ```
